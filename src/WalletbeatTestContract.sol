@@ -12,7 +12,7 @@ contract WalletbeatTestContract {
         i_erc721Token = erc721;
     }
 
-    function testSimulation() external {
+    function simulateFunction() external {
         (bool success,) = i_erc20Token.call(abi.encodeWithSignature("mint()"));
         if (!success) {
             revert WalletbeatTestContract__ERC20CallFailed();
