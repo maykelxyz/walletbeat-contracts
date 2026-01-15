@@ -3,7 +3,7 @@ pragma solidity 0.8.24;
 import {ERC721} from "../lib/openzeppelin-contracts/contracts/token/ERC721/ERC721.sol";
 import {Ownable} from "../lib/openzeppelin-contracts/contracts/access/Ownable.sol";
 
-contract WalletbeatTestErc20 is ERC721, Ownable {
+contract WalletbeatTestErc721 is ERC721, Ownable {
     error WalletbeatTestErc20__Soulbound();
     constructor(string memory name, string memory symbol) ERC721(name, symbol) {}
 
