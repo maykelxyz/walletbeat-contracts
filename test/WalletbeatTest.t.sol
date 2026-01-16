@@ -11,9 +11,17 @@ contract WalletbeatTest is Test {
     WalletbeatTestContract tc;
     WalletbeatTestErc20 erc20;
     WalletbeatTestErc721 erc721;
+    address tester;
 
     function setUp() external {
+        tester = makeAddr("testerAddress");
         deployer = new DeployContract();
         (tc, erc20, erc721) = deployer.run();
+    }
+
+    function testSimulation() external {
+        vm.prank(tester);
+        tc.simulateFunction();
+        vm.stopPrank();
     }
 }
